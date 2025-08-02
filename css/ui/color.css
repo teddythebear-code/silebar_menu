@@ -1,0 +1,14 @@
+:root{
+    --color1:#493548;
+    --color2:#DDC4DD;
+    --color3:#007991;
+    --color4:#439A86;
+    --color5:#E9D985;
+    --text-color:#ffffff;
+    --background-color:#000000;
+}
+
+body{
+    background-color: var(--background-color);
+    color: var(--text-color);  
+}

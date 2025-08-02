@@ -1,0 +1,70 @@
+@import url(./ui/Reset.css);
+@import url(./ui/color.css);
+@import url(./ui/font.css);
+
+body{
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+main{
+    padding: 2rem;
+    text-align: center;
+    
+}
+
+main p {
+    margin-bottom: 2rem;
+}
+#silebar{
+    height: 100vh;
+    width: 250px;
+    padding: 5px 1em;
+    background-color:var(--color1);
+    border-right: 1px solid var(--color2);
+
+    position: sticky;
+    top: 0;
+    align-self: start;
+}
+#silebar ul{
+    list-style: none;
+}
+#silebar ul li:first-child{
+    display: flex;
+    justify-content: flex-end;
+    .logo{
+        font-weight: bold;
+    }
+
+}
+#sileber ul li.active a{
+    color: var(--text-color);
+
+    svg{
+        fill: var(--text-color);
+    }
+}
+
+a{
+    text-decoration: none;
+}
+
+#silebar a, #silebar .dropdown-btn, #silebar .logo{
+    padding: .85em;
+    border-radius: .5em;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+.dropdown-btn{
+    width: 100%;
+    text-align: left;
+    background: none;
+    cursor: pointer;
+    border: none;
+    font: inherit;
+}
