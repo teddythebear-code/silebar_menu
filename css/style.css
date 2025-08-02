@@ -19,7 +19,7 @@ main p {
     margin-bottom: 2rem;
 }
 #silebar{
-    height: 100vh;
+    height: auto;
     width: 250px;
     padding: 5px 1em;
     background-color:var(--color1);
@@ -67,4 +67,8 @@ a{
     cursor: pointer;
     border: none;
     font: inherit;
+}
+
+#silebar a span, #silebar .dropdown-btn span{
+    flex-grow: 1;
 }
